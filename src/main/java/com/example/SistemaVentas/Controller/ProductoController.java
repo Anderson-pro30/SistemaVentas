@@ -4,6 +4,8 @@ import com.example.SistemaVentas.Entity.Producto;
 import com.example.SistemaVentas.Service.ProductoService;
 import org.springframework.web.bind.annotation.*;
 
+import java.util.List;
+
 @RestController
 @RequestMapping("/productos")
 public class ProductoController {
@@ -15,9 +17,10 @@ public class ProductoController {
         this.productoService = productoService;
     }
     @GetMapping
-    public String prueba(){
-        return "Controller funcionando";
+    public List<Producto> listarProductos(){
+        return productoService.listarProductos();
     }
+
 
     @PostMapping
     public Producto crearProducto(@RequestBody Producto producto){

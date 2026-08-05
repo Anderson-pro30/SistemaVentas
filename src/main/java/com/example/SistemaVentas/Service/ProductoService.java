@@ -4,6 +4,8 @@ import com.example.SistemaVentas.Entity.Producto;
 import com.example.SistemaVentas.Repository.ProductoRepository;
 import org.springframework.stereotype.Service;
 
+import java.util.List;
+
 @Service
 public class ProductoService {
 
@@ -14,8 +16,11 @@ public class ProductoService {
     }
 
     public Producto guardarProducto(Producto producto){
-        System.out.println(producto.getNombre());
         return productoRepository.save(producto);
+    }
+
+    public List<Producto> listarProductos(){
+        return productoRepository.findAll();
     }
 
 }
