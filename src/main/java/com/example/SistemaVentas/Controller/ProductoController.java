@@ -16,13 +16,13 @@ public class ProductoController {
     public ProductoController(ProductoService productoService) {
         this.productoService = productoService;
     }
-    @GetMapping
+    @GetMapping("/listar")
     public List<Producto> listarProductos(){
         return productoService.listarProductos();
     }
 
 
-    @PostMapping
+    @PostMapping("/guardar")
     public Producto crearProducto(@RequestBody Producto producto){
         return productoService.guardarProducto(producto);
     }

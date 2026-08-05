@@ -17,13 +17,13 @@ public class ClienteController {
         this.clienteService = clienteService;
     }
 
-    @PostMapping
+    @PostMapping("/guardar")
     public Cliente crearCliente( @RequestBody Cliente cliente){
         return clienteService.guardarCliente(cliente);
 
     }
 
-    @GetMapping
+    @GetMapping("/listar")
     public List<Cliente> listarClientes(){
         return clienteService.listarClientes();
     }
