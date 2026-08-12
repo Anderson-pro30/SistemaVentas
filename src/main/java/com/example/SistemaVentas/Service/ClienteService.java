@@ -2,11 +2,10 @@ package com.example.SistemaVentas.Service;
 
 import com.example.SistemaVentas.Entity.Cliente;
 import com.example.SistemaVentas.Repository.ClienteRepository;
-import org.springframework.stereotype.Service;
+
 
 import java.util.List;
 
-@Service
 public class ClienteService {
 
     private final ClienteRepository clienteRepository;
